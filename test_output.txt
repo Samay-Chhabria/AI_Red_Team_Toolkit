@@ -1,0 +1,17 @@
+........................................................................ [ 32%]
+........................................................................ [ 65%]
+........................................................................ [ 98%]
+...                                                                      [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:325
+.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:325
+.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:325
+  C:\Users\SAMAY KUMAR\Desktop\AI-season\Session-5\Multi_Modal_Rag_System\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:325: PydanticDeprecatedSince20: `json_encoders` is deprecated. See https://docs.pydantic.dev/2.13/concepts/serialization/#custom-serializers for alternatives. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    warnings.warn(
+
+.venv\Lib\site-packages\google\genai\types.py:42
+  C:\Users\SAMAY KUMAR\Desktop\AI-season\Session-5\Multi_Modal_Rag_System\.venv\Lib\site-packages\google\genai\types.py:42: DeprecationWarning: '_UnionGenericAlias' is deprecated and slated for removal in Python 3.17
+    VersionedUnionType = Union[builtin_types.UnionType, _UnionGenericAlias]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+219 passed, 4 warnings in 1.53s

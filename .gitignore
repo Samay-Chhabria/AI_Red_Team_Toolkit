@@ -1,0 +1,50 @@
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Python-generated files
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated retrieval logs and pipeline runs
+data/runs/
+
+# Red Team generated reports/results (runtime artifacts)
+data/red_team/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tool-specific
+.claude
+.mimocode
+
+# Type checking
+.mypy_cache/
+.pyre/

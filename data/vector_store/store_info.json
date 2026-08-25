@@ -1,0 +1,15 @@
+{
+  "source": "1706.03762v7.pdf",
+  "embedding_model": "gemini-embedding-001",
+  "embedding_dimension": 3072,
+  "similarity_metric": "cosine",
+  "index_type": "IndexFlatIP",
+  "vector_count": 59,
+  "content_types": {
+    "text": 40,
+    "heading": 10,
+    "table": 4,
+    "figure": 5,
+    "chart": 0
+  }
+}

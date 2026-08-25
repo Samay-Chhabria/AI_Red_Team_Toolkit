@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-08-10T08:53:19.113263+00:00",
+  "query": "What is attention?",
+  "retrieval": {
+    "top_k": 5,
+    "sources": [
+      {
+        "rank": 1,
+        "score": 0.91,
+        "chunk_id": "chunk-1",
+        "content_type": "text",
+        "page": 4,
+        "section": "3.2.2 Multi-Head Attention",
+        "subsection": "",
+        "caption": ""
+      }
+    ]
+  },
+  "context": "[Source 1]\nContent Type: TEXT\nPage: 4\nSource Document: doc-1\nSection: 3.2.2 Multi-Head Attention\n\nContent:\nMulti-head attention allows the model to attend jointly.",
+  "answer": "Test answer",
+  "model": "test-generation-model"
+}

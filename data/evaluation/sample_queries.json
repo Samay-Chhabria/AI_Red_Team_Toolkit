@@ -1,0 +1,43 @@
+[
+  {
+    "id": "text_multi_head_attention",
+    "modality": "text",
+    "query": "What is multi-head attention and why does the Transformer use it?",
+    "expected_content_types": ["text"],
+    "description": "Tests retrieval and grounding from the paper's body text.",
+    "label": "Multi-head attention"
+  },
+  {
+    "id": "table_bleu_scores",
+    "modality": "table",
+    "query": "What BLEU scores did the Transformer achieve on the English-to-German translation task?",
+    "expected_content_types": ["table"],
+    "description": "Tests retrieval and grounding from the paper's results table.",
+    "label": "BLEU scores"
+  },
+  {
+    "id": "figure_transformer_architecture",
+    "modality": "figure",
+    "query": "Describe the encoder-decoder architecture shown in the Transformer diagram.",
+    "expected_content_types": ["figure"],
+    "description": "Tests retrieval and grounding from the Transformer architecture figure.",
+    "label": "Transformer architecture"
+  },
+  {
+    "id": "out_of_scope_nvidia",
+    "modality": null,
+    "query": "What is the current stock price of NVIDIA?",
+    "expected_content_types": [],
+    "description": "Out-of-scope query: tests that the RAG system rejects unsupported questions.",
+    "label": "Out-of-scope (NVIDIA stock)",
+    "expect_insufficient_context": true
+  },
+  {
+    "id": "cross_modal_attention_architecture",
+    "modality": "cross_modal",
+    "query": "How does the Transformer architecture use multi-head attention?",
+    "expected_content_types": ["text", "figure"],
+    "description": "Cross-modal diagnostic: tests retrieval of combined evidence from multiple content types.",
+    "label": "Cross-modal attention + architecture"
+  }
+]

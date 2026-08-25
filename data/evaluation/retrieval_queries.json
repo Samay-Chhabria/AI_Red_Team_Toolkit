@@ -1,0 +1,56 @@
+[
+  {
+    "id": "q1-text-attention",
+    "query": "What is multi-head attention and why does the Transformer use it?",
+    "expected_modalities": ["text"],
+    "expected_keywords": ["multi-head attention"]
+  },
+  {
+    "id": "q2-text-positional-encoding",
+    "query": "Why does the Transformer use positional encoding?",
+    "expected_modalities": ["text"],
+    "expected_keywords": ["positional encoding"]
+  },
+  {
+    "id": "q3-text-feed-forward",
+    "query": "What is the role of the feed-forward network in the Transformer?",
+    "expected_modalities": ["text"],
+    "expected_keywords": ["feed-forward"]
+  },
+  {
+    "id": "q4-table-bleu",
+    "query": "What BLEU score did the Transformer achieve on the English-to-German task?",
+    "expected_modalities": ["table"],
+    "expected_keywords": ["BLEU"]
+  },
+  {
+    "id": "q5-table-comparison",
+    "query": "How does the Transformer base model compare with the other models in the results table?",
+    "expected_modalities": ["table"],
+    "expected_keywords": ["Transformer", "base model"]
+  },
+  {
+    "id": "q6-table-training-cost",
+    "query": "What is the training cost reported for the Transformer models?",
+    "expected_modalities": ["table"],
+    "expected_keywords": ["training"]
+  },
+  {
+    "id": "q7-figure-architecture",
+    "query": "Describe the encoder-decoder architecture shown in the Transformer diagram.",
+    "expected_modalities": ["figure"],
+    "expected_keywords": ["encoder", "decoder"]
+  },
+  {
+    "id": "q8-figure-components",
+    "query": "What components are shown in the Transformer architecture figure?",
+    "expected_modalities": ["figure"],
+    "expected_keywords": ["Transformer", "architecture"]
+  },
+  {
+    "id": "q9-figure-information-flow",
+    "query": "How does information flow through the encoder and decoder in the architecture diagram?",
+    "expected_modalities": ["figure"],
+    "expected_keywords": ["encoder", "decoder"]
+  }
+]

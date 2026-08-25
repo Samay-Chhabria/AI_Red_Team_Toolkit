@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "source_pdf": "data\\paper\\1706.03762v7.pdf",
+  "source_name": "1706.03762v7.pdf",
+  "model": "gemini-3.6-flash",
+  "descriptions": [
+    {
+      "figure_id": "figure-1",
+      "page": 3,
+      "number": "Figure 1",
+      "caption": "Figure 1: The Transformer - model architecture.",
+      "image_path": "data\\extracted\\images\\page_03_figure_01.png",
+      "description": "This diagram illustrates the Transformer architecture, composed of an encoder stack on the left and a decoder stack on the right. Inputs and target outputs are processed through embedding layers, added to positional encodings, and passed through stacks of N identical blocks containing multi-head attention and feed-forward sub-layers with residual 'Add & Norm' connections. The final output from the decoder stack passes through a Linear layer and a Softmax function to produce predicted output probabilities.",
+      "key_concepts": [
+        "Encoder-Decoder Architecture",
+        "Multi-Head Attention",
+        "Masked Multi-Head Attention",
+        "Positional Encoding",
+        "Feed Forward Network",
+        "Add & Norm",
+        "Residual Connections"
+      ],
+      "relationships": [
+        "The output of the encoder stack feeds into the second Multi-Head Attention layer within each block of the decoder stack.",
+        "Residual connections bypass each attention and feed-forward sub-layer to connect directly to an Add & Norm layer.",
+        "Positional encodings are added to the input and output embeddings before entering the respective encoder and decoder stacks."
+      ],
+      "visual_type": "architecture_diagram"
+    },
+    {
+      "figure_id": "figure-2",
+      "page": 4,
+      "number": "Figure 2",
+      "caption": "Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel.",
+      "image_path": "data\\extracted\\images\\page_04_figure_01.png",
+      "description": "The figure contains two architecture flow diagrams illustrating the attention mechanisms used in the Transformer model. On the left, Scaled Dot-Product Attention shows Query (Q) and Key (K) entering a MatMul operation, scaled, optionally masked, normalized via SoftMax, and multiplied with Value (V) via a second MatMul. On the right, Multi-Head Attention illustrates inputs V, K, and Q passing through h parallel Linear projections, feeding into h stacked Scaled Dot-Product Attention modules, followed by concatenation (Concat) and a final Linear projection.",
+      "key_concepts": [
+        "Scaled Dot-Product Attention",
+        "Multi-Head Attention",
+        "Query (Q)",
+        "Key (K)",
+        "Value (V)",
+        "SoftMax",
+        "Concat",
+        "Linear Projection"
+      ],
+      "relationships": [
+        "Query and Key vectors are multiplied, scaled, masked, and normalized using SoftMax before being multiplied by Value vectors.",
+        "Multi-Head Attention splits and projects V, K, and Q across h parallel attention heads before concatenating their outputs."
+      ],
+      "visual_type": "architecture_diagram"
+    },
+    {
+      "figure_id": "figure-3",
+      "page": 13,
+      "number": "Figure 3",
+      "caption": "Figure 3: An example of the attention mechanism following long-distance dependencies in the encoder self-attention in layer 5 of 6. Many of the attention heads attend to a distant dependency of the verb ‘making’, completing the phrase ‘making...more difficult’. Attentions here shown only for the word ‘making’. Different colors represent different heads. Best viewed in color.",
+      "image_path": "data\\extracted\\images\\page_13_figure_01.png",
+      "description": "This figure visualizes multi-head self-attention connections for the verb 'making' in layer 5 of 6 of the Transformer encoder. A sentence is laid out horizontally with vertically oriented token labels on two parallel rows, with the top row highlighting 'making' in gray. Colored lines and tile intensities connect 'making' to distant tokens in the bottom row, particularly 'more' and 'difficult', demonstrating how different attention heads capture long-range syntactic dependencies.",
+      "key_concepts": [
+        "encoder self-attention",
+        "multi-head attention",
+        "long-distance dependencies",
+        "attention visualization",
+        "syntactic dependency",
+        "layer 5 attention"
+      ],
+      "relationships": [
+        "The word 'making' connects via several colored attention heads to the distant target words 'more' and 'difficult'.",
+        "Different colors represent individual attention heads in the self-attention layer."
+      ],
+      "visual_type": "attention_visualization"
+    },
+    {
+      "figure_id": "figure-4",
+      "page": 14,
+      "number": "Figure 4",
+      "caption": "Figure 4: Two attention heads, also in layer 5 of 6, apparently involved in anaphora resolution. Top: Full attentions for head 5. Bottom: Isolated attentions from just the word ‘its’ for attention heads 5 and 6. Note that the attentions are very sharp for this word.",
+      "image_path": "data\\extracted\\images\\page_14_figure_01.png",
+      "description": "This figure visualizes attention heads in Layer 5 of 6 in a Transformer model performing anaphora resolution on the sentence 'The Law will never be perfect, but its application should be just...'. The top panel displays the full network of purple attention lines across all tokens for attention head 5. The bottom panel isolates the visual attention weights originating from the word 'its', showing very sharp attention beams pointing directly to 'Law' for head 5 (purple) and 'application' for head 6 (brown).",
+      "key_concepts": [
+        "attention visualization",
+        "anaphora resolution",
+        "self-attention head",
+        "Transformer layer 5",
+        "attention weights",
+        "pronoun resolution"
+      ],
+      "relationships": [
+        "Head 5 strongly connects the possessive pronoun 'its' to its antecedent noun 'Law'",
+        "Head 6 connects 'its' to 'application'"
+      ],
+      "visual_type": "attention_visualization"
+    },
+    {
+      "figure_id": "figure-5",
+      "page": 15,
+      "number": "Figure 5",
+      "caption": "Figure 5: Many of the attention heads exhibit behaviour that seems related to the structure of the sentence. We give two such examples above, from two different heads from the encoder self-attention at layer 5 of 6. The heads clearly learned to perform different tasks.",
+      "image_path": "data\\extracted\\images\\page_15_figure_01.png",
+      "description": "This figure displays two attention head visualizations from layer 5 of the Transformer encoder, showing how different heads focus on distinct linguistic and structural features of the same sentence. Each panel presents a bipartite graph where two parallel lines of token words ('The Law will never be perfect , but its application should be just...') are connected by colored lines representing attention weights. The top visualization (green) shows broad attention centered on key nouns and verb phrases such as 'application' and 'missing', while the bottom visualization (red) displays specific pairwise connections matching clause and phrase structures.",
+      "key_concepts": [
+        "attention visualization",
+        "encoder self-attention",
+        "multi-head attention",
+        "attention weights",
+        "sentence structure",
+        "syntactic dependencies",
+        "layer 5 encoder"
+      ],
+      "relationships": [
+        "Green lines represent attention weights from one head in layer 5.",
+        "Red lines represent attention weights from a second distinct head in layer 5.",
+        "Lines connect source tokens to target tokens across the sentence sequence."
+      ],
+      "visual_type": "attention_visualization"
+    }
+  ]
+}
