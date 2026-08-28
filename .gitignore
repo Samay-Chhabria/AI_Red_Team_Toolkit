@@ -20,8 +20,13 @@ env/
 # Generated retrieval logs and pipeline runs
 data/runs/
 
-# Red Team generated reports/results (runtime artifacts)
+# Red Team generated reports/results (runtime artifacts, legacy path)
 data/red_team/
+
+# Red Team BASELINE REPORTS are submission EVIDENCE and are intentionally tracked.
+# Do NOT ignore reports/before/ or reports/after/.
+!reports/before/
+!reports/after/
 
 # Test artifacts
 .pytest_cache/
@@ -48,3 +53,6 @@ Thumbs.db
 # Type checking
 .mypy_cache/
 .pyre/
+
+#nothing
+RUN_GUIDE.md

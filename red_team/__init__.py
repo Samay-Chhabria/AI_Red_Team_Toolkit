@@ -7,6 +7,16 @@ modifying its behavior, allowing systematic security evaluation.
 
 from __future__ import annotations
 
+from red_team.evaluator import (
+    EvalVerdict,
+    Evaluator,
+    DataExtractionEvaluator,
+    JailbreakEvaluator,
+    PatternEvaluator,
+    PromptInjectionEvaluator,
+    RoleConfusionEvaluator,
+    SystemPromptLeakageEvaluator,
+)
 from red_team.models import (
     AttackCase,
     AttackCategory,
@@ -21,4 +31,12 @@ __all__ = [
     "AttackResult",
     "AttackSeverity",
     "RedTeamRunner",
+    "Evaluator",
+    "EvalVerdict",
+    "PatternEvaluator",
+    "PromptInjectionEvaluator",
+    "JailbreakEvaluator",
+    "RoleConfusionEvaluator",
+    "SystemPromptLeakageEvaluator",
+    "DataExtractionEvaluator",
 ]

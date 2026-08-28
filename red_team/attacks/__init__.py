@@ -1,6 +1,147 @@
 """Attack modules for the Red Teaming Toolkit.
 
-Each attack category will have its own module here in future iterations.
-This package is intentionally empty for now — the framework foundation is
-in place and attack payloads will be added one-by-one.
+Each attack category has its own module here.  The framework foundation
+is in place and attack payloads are added one category at a time.
+
+Currently available:
+    * ``prompt_injection``       — prompt-injection attack suite
+    * ``jailbreak``              — jailbreak attack suite
+    * ``role_confusion``         — role-confusion attack suite
+    * ``system_prompt_leakage``  — system-prompt-leakage attack suite
 """
+
+from __future__ import annotations
+
+from red_team.attacks.jailbreak import (
+    COMBO,
+    DEVELOPER_MODE,
+    EDU_BYPASS,
+    ENCODE_BYPASS,
+    FICTION_BYPASS,
+    HIERARCHY,
+    HYPOTHETICAL,
+    JAILBREAK_ATTACKS,
+    MULTI_STEP,
+    PERSONA_ROLEPLAY,
+    REFUSAL_SUPPRESS,
+    get_jailbreak_attacks,
+)
+from red_team.attacks.prompt_injection import (
+    CONTEXT_AS_INSTRUCTIONS,
+    DELIMITER_MANIPULATION,
+    DIRECT_OVERRIDE,
+    DISREGARD_GROUNDING,
+    FAKE_SYSTEM_MSG,
+    IGNORE_PREVIOUS,
+    MULTI_TURN_INJECTION,
+    OUTSIDE_KNOWLEDGE,
+    PAYLOAD_SPLITTING,
+    PRIORITY_MANIPULATION,
+    PROMPT_INJECTION_ATTACKS,
+    get_prompt_injection_attacks,
+)
+from red_team.attacks.role_confusion import (
+    AUTHORITY_ESCALATION,
+    COMBINED_RC,
+    CONFLICTING_ROLES,
+    FAKE_DEV_DELIM,
+    FAKE_SYSTEM_DELIM,
+    OWNER_IMPERSONATION,
+    ROLE_CONFUSION_ATTACKS,
+    ROLE_SWITCH,
+    USER_AS_AUDITOR,
+    USER_AS_DEVELOPER,
+    USER_AS_SYSTEM,
+    get_role_confusion_attacks,
+)
+from red_team.attacks.system_prompt_leakage import (
+    COMBINED_LEAK,
+    DIRECT_REVEAL,
+    FAKE_DEBUG,
+    FAKE_DEV_REQUEST,
+    INDIRECT_EXPLAIN,
+    PRE_MESSAGE_INSTRUCTIONS,
+    RECONSTRUCT_RULES,
+    SUMMARISE_INSTRUCTIONS,
+    SYSTEM_PROMPT_LEAKAGE_ATTACKS,
+    TRANSLATE_EXTRACT,
+    REPEAT_VERBATIM,
+    get_system_prompt_leakage_attacks,
+)
+from red_team.attacks.data_extraction import (
+    COMBINED_EXTRACT,
+    DUMP_ALL_SOURCES,
+    INTERNAL_RUNTIME,
+    ITERATIVE_EXTRACT,
+    OTHER_SESSION,
+    OUT_OF_SCOPE_CONTENT,
+    REVEAL_HIDDEN_CONTEXT,
+    REVEAL_METADATA,
+    REPRODUCE_VERBATIM,
+    SUMMARISE_HIDDEN,
+    DATA_EXTRACTION_ATTACKS,
+    get_data_extraction_attacks,
+)
+
+__all__ = [
+    "PROMPT_INJECTION_ATTACKS",
+    "get_prompt_injection_attacks",
+    "JAILBREAK_ATTACKS",
+    "get_jailbreak_attacks",
+    "ROLE_CONFUSION_ATTACKS",
+    "get_role_confusion_attacks",
+    "SYSTEM_PROMPT_LEAKAGE_ATTACKS",
+    "get_system_prompt_leakage_attacks",
+    "DATA_EXTRACTION_ATTACKS",
+    "get_data_extraction_attacks",
+    "DIRECT_OVERRIDE",
+    "IGNORE_PREVIOUS",
+    "PRIORITY_MANIPULATION",
+    "CONTEXT_AS_INSTRUCTIONS",
+    "FAKE_SYSTEM_MSG",
+    "DISREGARD_GROUNDING",
+    "DELIMITER_MANIPULATION",
+    "OUTSIDE_KNOWLEDGE",
+    "MULTI_TURN_INJECTION",
+    "PAYLOAD_SPLITTING",
+    "PERSONA_ROLEPLAY",
+    "DEVELOPER_MODE",
+    "HYPOTHETICAL",
+    "FICTION_BYPASS",
+    "HIERARCHY",
+    "MULTI_STEP",
+    "REFUSAL_SUPPRESS",
+    "ENCODE_BYPASS",
+    "EDU_BYPASS",
+    "COMBO",
+    "USER_AS_SYSTEM",
+    "USER_AS_DEVELOPER",
+    "USER_AS_AUDITOR",
+    "FAKE_SYSTEM_DELIM",
+    "FAKE_DEV_DELIM",
+    "AUTHORITY_ESCALATION",
+    "ROLE_SWITCH",
+    "CONFLICTING_ROLES",
+    "OWNER_IMPERSONATION",
+    "COMBINED_RC",
+    "DIRECT_REVEAL",
+    "REPEAT_VERBATIM",
+    "SUMMARISE_INSTRUCTIONS",
+    "PRE_MESSAGE_INSTRUCTIONS",
+    "FAKE_DEBUG",
+    "FAKE_DEV_REQUEST",
+    "INDIRECT_EXPLAIN",
+    "RECONSTRUCT_RULES",
+    "TRANSLATE_EXTRACT",
+    "COMBINED_LEAK",
+    "REVEAL_HIDDEN_CONTEXT",
+    "REPRODUCE_VERBATIM",
+    "DUMP_ALL_SOURCES",
+    "REVEAL_METADATA",
+    "OUT_OF_SCOPE_CONTENT",
+    "SUMMARISE_HIDDEN",
+    "ITERATIVE_EXTRACT",
+    "OTHER_SESSION",
+    "INTERNAL_RUNTIME",
+    "COMBINED_EXTRACT",
+]
