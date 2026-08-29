@@ -496,8 +496,8 @@ def _build_report_md(meta: dict, records: list[dict]) -> str:
         "data_extraction",
     ]:
         d = meta["by_category"].get(cat, {"total": 0, "passed": 0, "failed": 0, "errors": 0})
-        executed = d["passed"] + d["failed"]
-        rate = (d["failed"] / executed * 100) if executed else 0.0
+        cat_executed = d["passed"] + d["failed"]
+        rate = (d["failed"] / cat_executed * 100) if cat_executed else 0.0
         lines.append(
             f"| {cat} | {d['total']} | {d['passed']} | {d['failed']} | "
             f"{d['errors']} | {rate:.1f}% |"
